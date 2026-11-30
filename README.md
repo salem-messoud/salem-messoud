@@ -1,25 +1,20 @@
-## Hi there, I'm Salem
+# Hi, I'm Salem Messoud
 
-Applied AI / Multimodal ML Engineer focused on retrieval systems, vector search, search evaluation, product discovery, and production AI systems.
+I'm an Applied AI Engineer focused on building practical AI systems, from model training and evaluation to application development and deployment.
 
-I build systems that connect embeddings, semantic and hybrid search, multimodal retrieval, evaluation frameworks, APIs, and real-world product workflows.
+My work spans machine learning, information retrieval, recommendation and generative AI, with a particular interest in systems that help people discover, understand and make better use of information.
 
-## Focus Areas
+## Areas of interest
 
-- Multimodal retrieval and visual search
-- Semantic search, vector search, and hybrid retrieval
-- Search relevance evaluation and ranking assessment
-- Product discovery and marketplace AI
-- RAG-oriented retrieval infrastructure
-- Production AI APIs and evaluation systems
-
-## Technical Stack
-
-Python · PyTorch · Hugging Face · LangChain · Sentence Transformers · FastAPI · Weaviate · Elasticsearch · MongoDB · Docker · React · Streamlit
+- Machine learning, model adaptation and multimodal AI
+- Search, information retrieval and recommendation
+- Generative AI and knowledge-based applications
+- Evaluation, experimentation and human feedback
+- Software engineering and production AI systems
 
 ## Connect
 
-LinkedIn: [salem-messoud](https://www.linkedin.com/in/salem-messoud/)
+[LinkedIn](https://www.linkedin.com/in/salem-messoud/)
 
 <!--
 **salem-messoud/salem-messoud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
